@@ -1,0 +1,2 @@
+ - Ko se pesem konča displayaj now playing: in naslov naslednje muzike
+ - pri komandi -np (now playing) dodaj še link do glasbe.
